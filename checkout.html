@@ -1,0 +1,83 @@
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Checkout • Argos RJ</title>
+      <link rel="stylesheet" href="assets/styles.css">
+
+    </head>
+    <body>
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="index.html" class="brand"><img src="assets/logo.png" alt="Argos RJ"><span>Argos RJ</span></a>
+          <nav class="nav" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="loja.html">Loja</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="faq.html">FAQ</a>
+            <a href="regras.html">Regras</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <div class="header-actions">
+            <a class="btn-soft" href="loja.html">Carrinho <span id="cartCount">0</span></a>
+            <div id="headerAuth"></div>
+          </div>
+        </div>
+      </header>
+
+<main class="section">
+  <div class="container" id="checkoutMain">
+    <h1 id="pageTitle">Checkout</h1>
+    <p class="section-sub" id="pageSubtitle">Pedido salvo em siteOrders/{discordId}/{orderId} e monitorado em tempo real.</p>
+    <div class="checkout-box">
+      <div class="panel"><div class="panel-body">
+        <form id="checkoutForm" class="list">
+          <div class="form-grid">
+            <div><label class="small">Email do comprador</label><input id="checkoutEmail" class="input" placeholder="email@exemplo.com"></div>
+            <div><label class="small">Conta Discord</label><input id="checkoutDiscord" class="input" readonly></div>
+            <div><label class="small">ID do jogo</label><input id="checkoutGameId" class="input" readonly></div>
+            <div><label class="small">Cupom</label><input id="checkoutCoupon" class="input" placeholder="ARGOS50"></div>
+          </div>
+          <div class="notice" id="checkoutStatus">Verificando requisitos...</div>
+          <table class="table">
+            <thead><tr><th>Item</th><th>Qtd</th><th>Total</th></tr></thead>
+            <tbody id="checkoutItems"></tbody>
+            <tfoot>
+              <tr><th>Subtotal</th><td></td><td id="checkoutSubtotal"></td></tr>
+              <tr><th>Desconto</th><td></td><td id="checkoutDiscount"></td></tr>
+              <tr><th>Total</th><td></td><td id="checkoutTotal"></td></tr>
+            </tfoot>
+          </table>
+          <div class="form-actions"><button class="btn" id="submitOrderBtn" type="submit">Salvar pedido</button></div>
+        </form>
+      </div></div>
+      <div class="panel" id="postOrderArea" style="display:none"><div class="panel-body">
+        <strong>Pagamento PIX</strong>
+        <p class="small" id="orderMonitorText">Aguardando pedido...</p>
+        <div class="qr-wrap"><img id="paymentQrImage" alt="QR PIX" style="display:none;max-width:240px;border-radius:18px"></div>
+        <div style="height:14px"></div>
+        <table class="table">
+          <tr><th>Pedido</th><td id="orderIdText">—</td></tr>
+          <tr><th>Status</th><td id="paymentStatus">pending</td></tr>
+        </table>
+        <div style="height:12px"></div>
+        <div id="paymentTicket"></div>
+        <div style="height:12px"></div>
+        <code class="mono" id="paymentQrText">Aguardando QR...</code>
+      </div></div>
+    </div>
+  </div>
+</main>
+
+      <footer class="footer">
+        <div class="container">Argos RJ • frontend Netlify + backend Render + Firebase Realtime Database</div>
+      </footer>
+      <div class="modal" id="skinModal"><div class="modal-card"><div id="skinModalBody"></div></div></div>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+      <script src="scripts/config.js"></script>
+      <script src="scripts/firebase-db.js"></script>
+      <script src="scripts/app.js"></script>
+    </body>
+    </html>

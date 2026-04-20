@@ -1,0 +1,14 @@
+[
+  {
+    "q": "Como faço login?",
+    "a": "Entre pela página de login e use o botão Discord. O retorno é tratado pela callback do frontend e a troca do código é feita no backend."
+  },
+  {
+    "q": "Preciso do ID do jogo para comprar?",
+    "a": "Sim. O checkout só libera para contas com ID do jogo confirmado."
+  },
+  {
+    "q": "Como recebo QR do PIX?",
+    "a": "O frontend cria o pedido no Firebase e o backend gera o pagamento pelo Mercado Pago, gravando QR e status no banco."
+  }
+]

@@ -1,0 +1,58 @@
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Suporte • Argos RJ</title>
+      <link rel="stylesheet" href="assets/styles.css">
+
+    </head>
+    <body>
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="index.html" class="brand"><img src="assets/logo.png" alt="Argos RJ"><span>Argos RJ</span></a>
+          <nav class="nav" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="loja.html">Loja</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="faq.html">FAQ</a>
+            <a href="regras.html">Regras</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <div class="header-actions">
+            <a class="btn-soft" href="loja.html">Carrinho <span id="cartCount">0</span></a>
+            <div id="headerAuth"></div>
+          </div>
+        </div>
+      </header>
+
+<main class="section">
+  <div class="container">
+    <h1 id="pageTitle">Suporte</h1>
+    <p class="section-sub" id="pageSubtitle"></p>
+    <div class="grid-2">
+      <div class="list-card">
+        <strong>Discord oficial</strong>
+        <p class="small">Canal principal para suporte e acompanhamento manual.</p>
+        <a class="btn" id="supportDiscord" target="_blank" href="#">Abrir Discord</a>
+      </div>
+      <div class="list-card">
+        <strong>Backend atual</strong>
+        <p class="small">Use essa URL para healthcheck, admin e callbacks.</p>
+        <code class="mono" id="supportBackend"></code>
+      </div>
+    </div>
+  </div>
+</main>
+
+      <footer class="footer">
+        <div class="container">Argos RJ • frontend Netlify + backend Render + Firebase Realtime Database</div>
+      </footer>
+      <div class="modal" id="skinModal"><div class="modal-card"><div id="skinModalBody"></div></div></div>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+      <script src="scripts/config.js"></script>
+      <script src="scripts/firebase-db.js"></script>
+      <script src="scripts/app.js"></script>
+    </body>
+    </html>

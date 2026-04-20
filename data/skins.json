@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ak-dragao",
+    "name": "AK Dragão",
+    "weapon": "AK-47",
+    "rarity": "Mythica",
+    "description": "Skin mythica inspirada em dragão roxo com acabamento premium.",
+    "image": "assets/ak-dragao-mythica.png"
+  },
+  {
+    "id": "m4-carbon",
+    "name": "M4 Carbon Veil",
+    "weapon": "M4",
+    "rarity": "Rara",
+    "description": "Visual escuro e discreto com linhas frias.",
+    "image": "assets/banner-profile.png"
+  },
+  {
+    "id": "deagle-royal",
+    "name": "Desert Eagle Royal Trace",
+    "weapon": "Desert Eagle",
+    "rarity": "Épica",
+    "description": "Detalhes fortes com brilho premium.",
+    "image": "assets/banner-main.png"
+  }
+]

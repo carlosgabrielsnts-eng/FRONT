@@ -1,0 +1,79 @@
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Dashboard • Argos RJ</title>
+      <link rel="stylesheet" href="assets/styles.css">
+
+    </head>
+    <body>
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="index.html" class="brand"><img src="assets/logo.png" alt="Argos RJ"><span>Argos RJ</span></a>
+          <nav class="nav" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="loja.html">Loja</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="faq.html">FAQ</a>
+            <a href="regras.html">Regras</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <div class="header-actions">
+            <a class="btn-soft" href="loja.html">Carrinho <span id="cartCount">0</span></a>
+            <div id="headerAuth"></div>
+          </div>
+        </div>
+      </header>
+
+<main class="section">
+  <div class="container">
+    <h1 id="pageTitle">Dashboard</h1>
+    <p class="section-sub" id="pageSubtitle">Conta, inventário, caixas, vínculo do ID e atividade em uma navegação limpa.</p>
+    <div class="kpis">
+      <div class="stat"><h3>Conta</h3><strong id="dashUser">—</strong><div class="small" id="dashDiscord">—</div></div>
+      <div class="stat"><h3>Inventário</h3><strong id="kpiInventory">0</strong><div class="small">Skins</div></div>
+      <div class="stat"><h3>Caixas</h3><strong id="kpiBoxes">0</strong><div class="small">Disponíveis</div></div>
+      <div class="stat"><h3>Pedidos</h3><strong id="kpiOrders">0</strong><div class="small">Checkout</div></div>
+    </div>
+    <div style="height:18px"></div>
+    <div class="layout-dashboard">
+      <aside class="panel"><div class="panel-body panel-menu">
+        <button class="dash-tab active" data-tab="tab-overview">Resumo</button>
+        <button class="dash-tab" data-tab="tab-inventory">Inventário</button>
+        <button class="dash-tab" data-tab="tab-boxes">Caixas</button>
+        <button class="dash-tab" data-tab="tab-link">Vínculo ID do jogo</button>
+        <button class="dash-tab" data-tab="tab-activity">Atividade</button>
+      </div></aside>
+      <section class="panel"><div class="panel-body">
+        <div id="tab-overview" class="dash-pane"><div id="overviewSummary"></div></div>
+        <div id="tab-inventory" class="dash-pane" style="display:none"><div id="inventoryPane"></div></div>
+        <div id="tab-boxes" class="dash-pane" style="display:none"><div id="boxesPane"></div></div>
+        <div id="tab-link" class="dash-pane" style="display:none">
+          <div class="notice" id="linkCurrentStatus">Nenhum ID enviado</div>
+          <div style="height:14px"></div>
+          <form id="linkGameForm" class="list">
+            <div><label class="small">ID do jogo</label><input class="input" id="linkGameId" placeholder="Digite o ID do jogo"></div>
+            <div class="form-actions">
+              <button class="btn" type="submit">Solicitar vínculo</button>
+              <button class="btn-soft" type="button" id="simulateConfirmBtn">Simular confirmação</button>
+            </div>
+          </form>
+        </div>
+        <div id="tab-activity" class="dash-pane" style="display:none"><div id="activityPane"></div></div>
+      </div></section>
+    </div>
+  </div>
+</main>
+
+      <footer class="footer">
+        <div class="container">Argos RJ • frontend Netlify + backend Render + Firebase Realtime Database</div>
+      </footer>
+      <div class="modal" id="skinModal"><div class="modal-card"><div id="skinModalBody"></div></div></div>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+      <script src="scripts/config.js"></script>
+      <script src="scripts/firebase-db.js"></script>
+      <script src="scripts/app.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,132 @@
+{
+  "featured": [
+    {
+      "id": "vip-argos",
+      "type": "package",
+      "name": "VIP Argos",
+      "price": 39.9,
+      "description": "Pacote VIP com benefícios de progressão e vantagens de conta.",
+      "image": "assets/VipArgos.png",
+      "category": "Vips"
+    },
+    {
+      "id": "box-mythic",
+      "type": "box",
+      "name": "Caixa Mythica",
+      "price": 24.9,
+      "description": "Caixa com chance de skins raras, lendárias e mythicas.",
+      "image": "assets/ak-dragao-mythica.png",
+      "category": "Caixas"
+    },
+    {
+      "id": "coins-500",
+      "type": "coins",
+      "name": "500 Coins",
+      "price": 19.9,
+      "description": "Pacote de moedas para compras e upgrades internos.",
+      "image": "assets/Coins500.png",
+      "category": "Coins"
+    }
+  ],
+  "all": [
+    {
+      "id": "box-rare",
+      "type": "box",
+      "name": "Caixa Rara",
+      "price": 9.9,
+      "description": "Chance maior de raridade rara e épica.",
+      "image": "assets/Coins100.png",
+      "category": "Caixas"
+    },
+    {
+      "id": "box-epic",
+      "type": "box",
+      "name": "Caixa Épica",
+      "price": 14.9,
+      "description": "Chance melhor de raridade épica e lendária.",
+      "image": "assets/Coins500.png",
+      "category": "Caixas"
+    },
+    {
+      "id": "box-legend",
+      "type": "box",
+      "name": "Caixa Lendária",
+      "price": 19.9,
+      "description": "Chance alta de lendária e baixa de mythica.",
+      "image": "assets/Coins1000.png",
+      "category": "Caixas"
+    },
+    {
+      "id": "box-mythic",
+      "type": "box",
+      "name": "Caixa Mythica",
+      "price": 24.9,
+      "description": "Caixa premium com melhor chance de mythica.",
+      "image": "assets/ak-dragao-mythica.png",
+      "category": "Caixas"
+    },
+    {
+      "id": "vip-argos",
+      "type": "package",
+      "name": "VIP Argos",
+      "price": 39.9,
+      "description": "Benefícios principais do servidor.",
+      "image": "assets/VipArgos.png",
+      "category": "Vips"
+    },
+    {
+      "id": "vip-divino",
+      "type": "package",
+      "name": "VIP Divino",
+      "price": 69.9,
+      "description": "Pacote avançado com mais recursos.",
+      "image": "assets/VipDivino.png",
+      "category": "Vips"
+    },
+    {
+      "id": "vip-imperial",
+      "type": "package",
+      "name": "VIP Imperial",
+      "price": 99.9,
+      "description": "Pacote premium com bônus expandidos.",
+      "image": "assets/VipImperial.png",
+      "category": "Vips"
+    },
+    {
+      "id": "vip-ultimate",
+      "type": "package",
+      "name": "VIP Ultimate",
+      "price": 149.9,
+      "description": "Top tier para conta principal.",
+      "image": "assets/VipUltimate.png",
+      "category": "Vips"
+    },
+    {
+      "id": "coins-100",
+      "type": "coins",
+      "name": "100 Coins",
+      "price": 5.9,
+      "description": "Moedas para compras internas.",
+      "image": "assets/Coins100.png",
+      "category": "Coins"
+    },
+    {
+      "id": "coins-500",
+      "type": "coins",
+      "name": "500 Coins",
+      "price": 19.9,
+      "description": "Moedas com melhor custo.",
+      "image": "assets/Coins500.png",
+      "category": "Coins"
+    },
+    {
+      "id": "coins-1000",
+      "type": "coins",
+      "name": "1000 Coins",
+      "price": 34.9,
+      "description": "Moedas em pacote maior.",
+      "image": "assets/Coins1000.png",
+      "category": "Coins"
+    }
+  ]
+}

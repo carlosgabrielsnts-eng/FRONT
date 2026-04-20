@@ -1,0 +1,80 @@
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Home • Argos RJ</title>
+      <link rel="stylesheet" href="assets/styles.css">
+
+    </head>
+    <body>
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="index.html" class="brand"><img src="assets/logo.png" alt="Argos RJ"><span>Argos RJ</span></a>
+          <nav class="nav" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="loja.html">Loja</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="faq.html">FAQ</a>
+            <a href="regras.html">Regras</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <div class="header-actions">
+            <a class="btn-soft" href="loja.html">Carrinho <span id="cartCount">0</span></a>
+            <div id="headerAuth"></div>
+          </div>
+        </div>
+      </header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="card"><div class="card-body">
+        <div class="pill-row">
+          <span class="pill">Loja + Dashboard</span>
+          <span class="pill">Frontend Netlify</span>
+          <span class="pill">Backend Render</span>
+        </div>
+        <h1 id="pageTitle">Argos RJ</h1>
+        <p class="lead" id="pageSubtitle">Sistema completo de loja e dashboard para seu servidor MTA, com fluxo real de Firebase, inventário, caixas e checkout com PIX.</p>
+        <div class="pill-row">
+          <span class="status success" id="serverHealth">Verificando backend...</span>
+          <span class="status idle">Discord login</span>
+          <span class="status idle">Mercado Pago via backend</span>
+        </div>
+        <div class="inline">
+          <a class="btn" href="login.html">Entrar com Discord</a>
+          <a class="btn-soft" href="loja.html">Abrir loja</a>
+          <a class="btn-soft" id="heroDiscordInvite" target="_blank" href="#"><span id="heroDiscordText">Discord</span></a>
+        </div>
+      </div></div>
+      <div class="hero-image"><img src="assets/banner-main.png" alt="Banner Argos RJ"></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Destaques</h2>
+      <p class="section-sub">Produtos principais, visual limpo e fluxo pronto para checkout.</p>
+      <div class="product-grid" id="featuredProducts"></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container grid-3">
+      <div class="stat"><h3>Status da conta</h3><strong>Login Discord</strong><div class="small">Conexão da conta e sincronização no Firebase.</div></div>
+      <div class="stat"><h3>Inventário</h3><strong>Skins e caixas</strong><div class="small">Inspecionar, equipar, desequipar e abrir caixas por modal.</div></div>
+      <div class="stat"><h3>Checkout</h3><strong>PIX automatizado</strong><div class="small">Pedido salvo no banco, worker do backend gera QR e status.</div></div>
+    </div>
+  </section>
+</main>
+
+      <footer class="footer">
+        <div class="container">Argos RJ • frontend Netlify + backend Render + Firebase Realtime Database</div>
+      </footer>
+      <div class="modal" id="skinModal"><div class="modal-card"><div id="skinModalBody"></div></div></div>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+      <script src="scripts/config.js"></script>
+      <script src="scripts/firebase-db.js"></script>
+      <script src="scripts/app.js"></script>
+    </body>
+    </html>

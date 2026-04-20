@@ -1,0 +1,54 @@
+    <!doctype html>
+    <html lang="pt-BR">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Login • Argos RJ</title>
+      <link rel="stylesheet" href="assets/styles.css">
+
+    </head>
+    <body>
+      <header class="topbar">
+        <div class="container topbar-inner">
+          <a href="index.html" class="brand"><img src="assets/logo.png" alt="Argos RJ"><span>Argos RJ</span></a>
+          <nav class="nav" id="siteNav">
+            <a href="index.html">Home</a>
+            <a href="loja.html">Loja</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="faq.html">FAQ</a>
+            <a href="regras.html">Regras</a>
+            <a href="suporte.html">Suporte</a>
+          </nav>
+          <div class="header-actions">
+            <a class="btn-soft" href="loja.html">Carrinho <span id="cartCount">0</span></a>
+            <div id="headerAuth"></div>
+          </div>
+        </div>
+      </header>
+
+<main class="login-hero">
+  <section class="container">
+    <div class="card login-card"><div class="card-body">
+      <span class="badge">Discord OAuth</span>
+      <h1 id="pageTitle">Login</h1>
+      <p class="lead" id="pageSubtitle">Botão funcional, callback alinhada e troca do código feita no backend.</p>
+      <div class="notice">Callback configurada no frontend: <strong id="callbackText"></strong></div>
+      <div style="height:14px"></div>
+      <button class="btn" id="discordLoginBtn">Continuar com Discord</button>
+      <hr class="sep">
+      <p class="small">O client secret não fica no frontend. A autorização vai para o Discord e a troca do code acontece no backend do Render.</p>
+    </div></div>
+  </section>
+</main>
+
+      <footer class="footer">
+        <div class="container">Argos RJ • frontend Netlify + backend Render + Firebase Realtime Database</div>
+      </footer>
+      <div class="modal" id="skinModal"><div class="modal-card"><div id="skinModalBody"></div></div></div>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+      <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+      <script src="scripts/config.js"></script>
+      <script src="scripts/firebase-db.js"></script>
+      <script src="scripts/app.js"></script>
+    </body>
+    </html>
